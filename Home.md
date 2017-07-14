@@ -36,9 +36,8 @@ $ pytest              # Run the test suite
 ============================= test session starts ==============================
 platform darwin -- Python 3.6.1, pytest-3.0.7, py-1.4.33, pluggy-0.4.0
 rootdir: ..../repos/magmacore, inifile:
-collected 72 items
+collected 70 items
 
-tests/test_expressions.py ..
 tests/test_circuit/test_anon.py .
 tests/test_circuit/test_declare.py .
 tests/test_circuit/test_define.py .
@@ -104,5 +103,5 @@ tests/test_wire/test_named2b.py .
 tests/test_wire/test_named2c.py .
 tests/test_wire/test_pos.py .
 
-========================== 72 passed in 1.51 seconds ===========================
+========================== 70 passed in 1.45 seconds ===========================
 ```
