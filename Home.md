@@ -4,34 +4,21 @@ Welcome to the magmacore wiki!
 ## Mac OS
 
 Install Python 3
-### Conda
-Conda is a cross-platform package and environment manager that installs, runs, and updates packages and their dependencies. It allows you to easily set up and switch between environments on your local computer. Conda is included in all versions of Anaconda and Miniconda.
-
-The fastest way to get and install conda is to download Miniconda, a mini version of Anaconda that includes just conda and its dependencies. Anaconda has all that plus over 720 open source packages that install with Anaconda or can be installed with the simple conda install command.
-
-[Anaconda Homepage](https://www.continuum.io)
-#### miniconda
-```bash
-$ wget https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
-$ bash Miniconda3-latest-MacOSX-x86_64.sh
+### Homebrew
 ```
-
-#### anaconda
-```bash
-$ wget https://repo.continuum.io/archive/Anaconda3-4.4.0-MacOSX-x86_64.sh
-$ bash Anaconda3-4.4.0-MacOSX-x86_64.sh
+brew install python3
 ```
 
 
-## Installation
+### Installation
 ```shell
-$ pip install -r requirements.txt
-$ python setup.py install
+$ pip3 install -r requirements.txt
+$ python3 setup.py install
 ```
 ### Developer Setup
 ```shell
-$ pip install -e .    # Install a symbolic link to the current working directory as a Python package
-$ pip install pytest  # Testing infrastructure
+$ pip3 install -e .    # Install a symbolic link to the current working directory as a Python package
+$ pip3 install pytest  # Testing infrastructure
 $ pytest              # Run the test suite
 ============================= test session starts ==============================
 platform darwin -- Python 3.6.1, pytest-3.0.7, py-1.4.33, pluggy-0.4.0
