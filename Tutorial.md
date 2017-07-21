@@ -84,5 +84,9 @@ o review naming conventions
     # library functions that create a circuit instance based on the type of the inputs
     mux(S, I0, I1) - instance a mux and wire it up
 
+    Other examples
+    And2 = DefineAnd(2)
+    Add2 = DefineAdd(2)
+
 
 
