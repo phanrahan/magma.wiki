@@ -3,9 +3,9 @@ move to magmathon repo?
 Installation
 
 Getting started
-- creating circuits
-- generating verilog
-- running the simulator
+- Creating circuits
+- Generating verilog
+- Running the simulator
 
 Circuits
 - Meta-programmed Circuits
@@ -13,31 +13,34 @@ Circuits
 - Circuit instances
 
 Wiring
-- explicit wire
-- call circuit function
+- wire
+- call circuit instance
 
 Combinational logic
+- Logic operators
+- Arithmetic operators
+- Comparison operators
 
 Sequential logic
+- Flip flops: DFF, ...
+- Registers
 
 Types and operations
-
 - Bit
 - Array(n,T)
 - Tuple(name0, T0, name1, T1, …, namen, Tn)
-
 - Bits(n) = Array(n, Bit)
 - SInt(n)
 - UInt(n)
 
-Circuit declarations and definitions
- - DeclareCircuit
- - DefineCircuit
- - EndCircuit
+Circuit metaprograming
+- Declarations: DeclareCircuit
+- Definitions: DefineCircuit, EndCircuit
+- DefineX convention
+- DefineRegister(n)
 
 Circuit subclasses
-
-Circuit metaprogramming
+- class SubCircuit(Circuit)
 
 Higher-order circuit operators
 - compose
