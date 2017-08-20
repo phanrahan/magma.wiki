@@ -1,3 +1,3 @@
-Creating circuits
-Generating verilog
-Simulation
+- Creating circuits
+- Generating verilog
+- Simulation
