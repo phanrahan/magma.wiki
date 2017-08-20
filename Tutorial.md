@@ -4,15 +4,6 @@ Installation
 
 [Getting Started](https://github.com/phanrahan/magma/wiki/Getting-Started/)
 
-[Circuits](https://github.com/phanrahan/magma/wiki/Circuits/)
-- Meta-programmed Circuits
-- Circuits
-- Circuit instances
-
-[Wiring](https://github.com/phanrahan/magma/wiki/Wiring/)
-- wire
-- call circuit instance
-
 [Combinational Logic](https://github.com/phanrahan/magma/wiki/Combinational/)
 - Logic operators
 - Arithmetic operators
