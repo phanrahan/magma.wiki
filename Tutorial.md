@@ -34,13 +34,8 @@ Circuit metaprograming
 Circuit subclasses
 - class SubCircuit(Circuit)
 
-Higher-order circuit operators
-- compose
-- curry, uncurry
-- fork, join, flat
-- row, col
-- fold
-- braid
+[Types](https://github.com/phanrahan/magma/wiki/Higher/)
+
 
 Appendix: Logisym
 - generating magma circuit from logisim
