@@ -2,10 +2,7 @@ move to magmathon repo?
 
 Installation
 
-Getting started
-- Creating circuits
-- Generating verilog
-- Running the simulator
+[Getting Started](https://github.com/phanrahan/magma/wiki/GettingStarted/)
 
 Circuits
 - Meta-programmed Circuits
