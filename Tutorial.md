@@ -34,7 +34,7 @@ Circuit metaprograming
 Circuit subclasses
 - class SubCircuit(Circuit)
 
-[Types](https://github.com/phanrahan/magma/wiki/Higher/)
+[Higher-Order circuit operators](https://github.com/phanrahan/magma/wiki/Higher/)
 
 
 Appendix: Logisym
