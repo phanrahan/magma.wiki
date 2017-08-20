@@ -20,8 +20,6 @@ Installation
 - Definitions: DefineCircuit, EndCircuit
 - DefineX convention
 - DefineRegister(n)
-
-[Circuit Subclasses](https://github.com/phanrahan/magma/wiki/Subclass/)
 - class SubCircuit(Circuit)
 
 [Higher-Order circuit operators](https://github.com/phanrahan/magma/wiki/Higher/)
