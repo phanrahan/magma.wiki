@@ -22,13 +22,8 @@ Sequential logic
 - Flip flops: DFF, ...
 - Registers
 
-Types and operations
-- Bit
-- Array(n,T)
-- Tuple(name0, T0, name1, T1, …, namen, Tn)
-- Bits(n) = Array(n, Bit)
-- SInt(n)
-- UInt(n)
+[Types](https://github.com/phanrahan/magma/wiki/Types/)
+
 
 Circuit metaprograming
 - Declarations: DeclareCircuit
