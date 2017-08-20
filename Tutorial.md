@@ -2,7 +2,7 @@ move to magmathon repo?
 
 Installation
 
-[Getting Started](https://github.com/phanrahan/magma/wiki/GettingStarted/)
+[Getting Started](https://github.com/phanrahan/magma/wiki/Getting-Started/)
 
 Circuits
 - Meta-programmed Circuits
