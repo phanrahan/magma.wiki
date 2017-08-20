@@ -4,38 +4,41 @@ Installation
 
 [Getting Started](https://github.com/phanrahan/magma/wiki/Getting-Started/)
 
-Circuits
+[Circuits](https://github.com/phanrahan/magma/wiki/Circuits/)
 - Meta-programmed Circuits
 - Circuits
 - Circuit instances
 
+[Wiring](https://github.com/phanrahan/magma/wiki/Wiring/)
 Wiring
 - wire
 - call circuit instance
 
+[Combinational Logic](https://github.com/phanrahan/magma/wiki/Combinational/)
 Combinational logic
 - Logic operators
 - Arithmetic operators
 - Comparison operators
 
+[Sequential Logic](https://github.com/phanrahan/magma/wiki/Sequential/)
 Sequential logic
 - Flip flops: DFF, ...
 - Registers
 
 [Types](https://github.com/phanrahan/magma/wiki/Types/)
 
-
+[Circuit Metaprogramming](https://github.com/phanrahan/magma/wiki/Metaprogramming/)
 Circuit metaprograming
 - Declarations: DeclareCircuit
 - Definitions: DefineCircuit, EndCircuit
 - DefineX convention
 - DefineRegister(n)
 
+[Circuit Subclasses](https://github.com/phanrahan/magma/wiki/Subclass/)
 Circuit subclasses
 - class SubCircuit(Circuit)
 
 [Higher-Order circuit operators](https://github.com/phanrahan/magma/wiki/Higher/)
-
 
 Appendix: Logisym
 - generating magma circuit from logisim
