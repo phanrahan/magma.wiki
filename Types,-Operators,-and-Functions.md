@@ -1,5 +1,3 @@
-Types, Operators, and Functions
-
 ## Magma Types and Values
 
 Magma is a strongly typed language within python.
