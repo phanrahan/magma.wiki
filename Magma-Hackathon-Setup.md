@@ -7,15 +7,15 @@ $ mkdir magma_hackathon
 $ cd magma_hackathon
 ```
 
-We will need python (we recommend 3) and pip (python's package manager). Here are two common ways to install them:
+We will need python (we recommend 3), pip (python's package manager), and verilator (to run tests). Here are two common ways to install them:
 ### MacOS/Homebrew
 ```
-$ brew install python3
+$ brew install python3 verilator
 ```
 
 ### Ubuntu
 ```
-$ sudo apt-get install python3 python3-pip
+$ sudo apt-get install python3 python3-pip verilator
 ```
 
 Install virtualenv. For Python 2, replace `pip3` with `pip`. `--user` installs to a local directory (does not need sudo)
