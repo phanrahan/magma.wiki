@@ -86,7 +86,7 @@ and all the elements of these arrays are flattened into a single array.
 The `fork` functions takes a list of n circuits
 with the same interface.
 
-![fork(https://github.com/phanrahan/magma/blob/master/doc/images/fork.jpg)
+![fork](https://github.com/phanrahan/magma/blob/master/doc/images/fork.jpg)
 
 A new circuit is returned with the inputs *forked* and outputs joined.
 Forking an input means that the same value is wired up to all the inputs.
