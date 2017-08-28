@@ -25,7 +25,7 @@ Installation
 - Registers
 - Memories
 
-[Circuit Metaprogramming](https://github.com/phanrahan/magma/wiki/Metaprogramming/)
+[Circuit Metaprogramming](https://github.com/phanrahan/magma/wiki/Circuit-Metaprogramming/)
 - Declarations: DeclareCircuit
 - Definitions: DefineCircuit, EndCircuit
 - class SubCircuit(Circuit)
