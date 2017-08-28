@@ -4,16 +4,8 @@ Installation
 
 [Getting Started](https://github.com/phanrahan/magma/wiki/Getting-Started/)
 
-[Combinational Logic](https://github.com/phanrahan/magma/wiki/Combinational/)
-- Logic operators
-- Arithmetic operators
-- Comparison operators
-- Multiplexers
-- Decoders and Encoders
+[Circuits(https://github.com/phanrahan/magma/wiki/Circuits/)
 
-[Sequential Logic](https://github.com/phanrahan/magma/wiki/Sequential/)
-- Flip flops
-- Registers
 
 [Types](https://github.com/phanrahan/magma/wiki/Types/)
 - Bit
