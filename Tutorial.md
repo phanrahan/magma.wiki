@@ -8,12 +8,20 @@ Installation
 - Logic operators
 - Arithmetic operators
 - Comparison operators
+- Multiplexers
+- Decoders and Encoders
 
 [Sequential Logic](https://github.com/phanrahan/magma/wiki/Sequential/)
 - Flip flops: DFF, ...
 - Registers
 
 [Types](https://github.com/phanrahan/magma/wiki/Types/)
+- Bit
+- Array(n,T)
+- Tuple(name0, T0, name1, T1, …, namen, Tn)
+- Bits(n) = Array(n, Bit)
+- SInt(n)
+- UInt(n)
 
 [Circuit Metaprogramming](https://github.com/phanrahan/magma/wiki/Metaprogramming/)
 - Declarations: DeclareCircuit
