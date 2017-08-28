@@ -41,3 +41,5 @@ $ pip install jupyter
 $ cd magma/notebooks
 $ jupyter notebook  # starts the notebook server, view it in your browser
 ```
+
+To program the icestick, you will need to install the icestorm toolchain. Follow the instructions on the [icestorm website](http://www.clifford.at/icestorm/) under "Where are the Tools? How to install?". MacOS users be sure to read [these notes](http://www.clifford.at/icestorm/notes_osx.html)
