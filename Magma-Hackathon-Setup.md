@@ -30,7 +30,9 @@ Create and activate a virtual environment (replace `python3` with your desired P
 $ virtualenv magma_venv -p python3
 $ source magma_venv/bin/activate
 ```
-Later, you can deactivate the virtual environment with the command `deactivate`
+Later, you can deactivate the virtual environment with the command `deactivate`.
+
+With the virtual environment activated, `pip` and `python` will point to a "virtual" version setup specifically for this hackathon. **NOTE:** following the installation steps for the magma packages, remember to use `pip` and not `pip3`.
 
 # Setup
 Follow these following guides for setting up magma's Python package ecosystem. Note, when you've finished one repository, be sure to run `cd ..` to install the next repository in your top-level hackathon directory.
