@@ -28,8 +28,6 @@ Installation
 [Circuit Metaprogramming](https://github.com/phanrahan/magma/wiki/Metaprogramming/)
 - Declarations: DeclareCircuit
 - Definitions: DefineCircuit, EndCircuit
-- DefineX convention
-- DefineRegister(n)
 - class SubCircuit(Circuit)
 
 [Higher-Order Circuit functions](https://github.com/phanrahan/magma/wiki/Higher-Order-Circuit-Operators/)
