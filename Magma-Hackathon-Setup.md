@@ -23,9 +23,10 @@ Install virtualenv. For Python 2, replace `pip3` with `pip`. `--user` installs t
 $ pip3 install --user virtualenv
 ```
 
-Create a virtual environment (replace `python3` with your desired Python)
+Create and activate a virtual environment (replace `python3` with your desired Python). **NOTE:** You will will need to run the `source magma_venv/bin/activate` command every time you start a new shell.
 ```
 $ virtualenv magma_venv -p python3
+$ source magma_venv/bin/activate
 ```
 
 # Setup
