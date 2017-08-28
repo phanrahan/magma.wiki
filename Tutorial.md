@@ -30,7 +30,7 @@ Installation
 - DefineRegister(n)
 - class SubCircuit(Circuit)
 
-[Higher-Order Circuit functions](https://github.com/phanrahan/magma/wiki/Higher/)
+[Higher-Order Circuit functions](https://github.com/phanrahan/magma/wiki/Higher-Order-Circuit-Operators/)
 - compose
 - curry, uncurry
 - fork, join, flat
