@@ -111,8 +111,9 @@ as well as arithmetic and comparison operastors.
 - Less than or equal `<=`
 - Greater than `>`
 - Greater than or equal `>=`
+
 Note that the the right shift operator when applied to an `SInt` becomes 
-an arithmetic shift right (which replicates the sign bit as it shifts right).
+an arithmetic shift right operator (which replicates the sign bit as it shifts right).
 
 ## Functions
 
