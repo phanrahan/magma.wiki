@@ -32,9 +32,9 @@ Later, you can deactivate the virtual environment with the command `deactivate`
 
 # Setup
 Follow these following guides for setting up magma's Python package ecosystem. Note, when you've finished one repository, be sure to run `cd ..` to install the next repository in your top-level hackathon directory.
-* [magma setup instructions](https://github.com/phanrahan/magma#setup)
-* [mantle setup instructions](https://github.com/phanrahan/mantle#setup)
-* [loam setup instructions](https://github.com/phanrahan/loam#setup)
+* [magma](https://github.com/phanrahan/magma#setup)
+* [mantle](https://github.com/phanrahan/mantle#setup)
+* [loam](https://github.com/phanrahan/loam#setup)
 
 To follow along with the notebook examples, install jupyter.  Read the [jupyter documentation](http://jupyter-notebook.readthedocs.io/en/latest/) for more information.
 ```
