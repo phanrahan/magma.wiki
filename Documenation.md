@@ -8,7 +8,7 @@ move to magmathon repo?
 - [Counter](https://github.com/phanrahan/magma/blob/master/notebooks/tutorial/Counter.ipynb)
 - [Verilog](https://github.com/phanrahan/magma/blob/master/notebooks/tutorial/Verilog.ipynb)
 
-[Types and Operations](https://github.com/phanrahan/magma/wiki/Types,-Operators,-and-Functions)
+[Types, Operators, and Functions](https://github.com/phanrahan/magma/wiki/Types,-Operators,-and-Functions)
 - Type hierarchy
   - Clock
   - Bit
