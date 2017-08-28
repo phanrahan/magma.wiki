@@ -25,16 +25,16 @@ move to magmathon repo?
   - sint
 
 - Operators
-  - All
-     == !=
+   - All
+     - \== \!=
   - Bit
-     & | ^ ~
+     - & | ^ ~
   - Bits
-     & | ^ ~ >> <<
+     - & | ^ ~ >> <<
   - UInt, Sint
-     >>
-     +, -, *, /
-     < <= > >=
+     - \>>
+     - +, -, *, /
+     - < <= > >=
 
 - Functions
   - concat
