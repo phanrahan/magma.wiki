@@ -4,7 +4,7 @@ move to magmathon repo?
 
 [Getting Started](https://github.com/phanrahan/magma/wiki/Getting-Started/)
 
-[Types](https://github.com/phanrahan/magma/wiki/Types/)
+[Types and Operations](https://github.com/phanrahan/magma/wiki/Types-and-Operations/)
 - Clock
 - Bit
 - Array(n,T)
