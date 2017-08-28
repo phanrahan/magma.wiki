@@ -36,19 +36,14 @@ move to magmathon repo?
   - zext
   - sext
 
+- [Mantle](https://github.com/phanrahan/mantle)
+
 [Circuits](https://github.com/phanrahan/magma/wiki/Circuits/)
 
-- Combinational logic
-  - Logical Operators
-  - Arithmetic Operators
-  - Comparison Operators
-  - Multiplexers
-  - Decoders, Encoders, and Arbiters
-- Sequential logic
-  - Flip-flops and Register
-  - Counters
-  - Shift Registers
-- Memory
+- Circuits
+- Circuit instances
+- Wiring
+- Naming conventions
 
 [Circuit Metaprogramming](https://github.com/phanrahan/magma/wiki/Circuit-Metaprogramming/)
 - Declarations: DeclareCircuit
