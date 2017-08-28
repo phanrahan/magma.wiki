@@ -1,9 +1,12 @@
 Types, Operators, and Functions
 
-## Type hierarchy
+## Magma Types and Values
 
 Magma is a strongly typed language within python.
-The base type in Magma is a `Type`.
+All Magma types are python classes.
+Magma types are used to declare the interface to a Circuit.
+Instances of Magma types are Magma values.
+Instances of circuits contain an interface with Magma values.
 
 The first major set of types are single bit types. 
 They are subclasses of `_Bit`.
@@ -19,48 +22,63 @@ The second major type in Magma is the `Array` type.
 An `Array` consists of `n` values of the same type `T`.
 ```
 Array(n,T)
-  Bits(n) # = Array(n, Bit)
-    SInt(n)
-    UInt(n)
 ```
-These type constructors are functions in python.
-When calling these functions they return a a new class of that type.
-The `Bits` types is equivalent to an array of `Bit`.
-The `UInt` and `SInt` created unsigned and signed integer types.
-`Bits`, `UInt`, and `SInt` are separate types because support different operations.
 
 The third major type in Magma is the `Tuple` type.
 An `Tuple` consists of `n` named values of different types `Tn`.
 ```
 Tuple(name0, T0, name1, T1, …, namen, Tn)
 ```
-This type constructor is also a python function and returns a new Magma `Type`.
 
-Magma types are python classes.
-The Magma type `Type` is a subclass of `Kind`.
+The `Bits` type is equivalent to an array of `Bit`.
+It is a subclass of an array type.
+The `UInt` and `SInt` create unsigned and signed integer types.
+`Uint` and `SInt` are subclasses of the `Bits` type.
+`Bits`, `UInt`, and `SInt` are separate types because support different operations.
+```
+Bits(n) # = Array(n, Bit)
+SInt(n)
+UInt(n)
+```
+
+These type constructors (`Array`, `Tuple`, `Bits`, `UInt`, and `SInt` are python functions
+that return new python classes.
+The classes returned are subclasses of the Magma class `Kind`, the abstract base class for all Magma types.
+The `Bit` class is a subclass of `BitKind`;
+the `Clock` class is a subclass of `ClockKind;
+All constructed Array classes are subclasses of `ArrayKind`;
+and so on.
 Types can be tested for equality and inequality.
+
+Values of instances of Magma classses.
+All values are subclasses of the Magma type `Type`.
+An instance of `Bit` is a subclass of `BitType`, 
+and so on.
 
 ## Conversions
 
-The following conversion functions are provided.
+Conversions between values are performed with conversion functions.
+The functions follow the standard python convention for converting values,
+e.g. int(s,base) converts a string in the given base to an integer.
+
 ```
-# convert to a Bit
+# convert to a Bit value
 bit(int|clock|Array(1,Bit)|Bits(1)|UInt(1)|SInt(1))
 
-# convert to a Clock
+# convert to a Clock value
 clock(int|bit|Array(1,Bit)|Bits(1)|UInt(1)|SInt(1))
 
-# convert to an Array(n,T)
+# convert to an Array(n,T) value
 array(int|bit|Bits(n)|UInt(n)|SInt(n)|[t0, t1, ..., tn])
 
-# convert to Bits(n)
+# convert to Bits(n) value
 bits(int|bit|Array(n,Bit)|UInt(n)|SInt(n)|[b0, b1, ..., bn])
 
-# convert to an unsigned int UInt(n)
+# convert to an unsigned int UInt(n) value
 uint(int|bit|Array(n,Bit)|Bits(n)|SInt(n)|[t0, b1, ..., bn])
 
-# convert to a signed int SInt(n)
-  - sint(int|bit|Array(n,Bit)|Bits(n)|UInt(n)|[t0, b1, ..., bn])
+# convert to a signed int SInt(n) value
+sint(int|bit|Array(n,Bit)|Bits(n)|UInt(n)|[t0, b1, ..., bn])
 ```
 
 ## Operations
