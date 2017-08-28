@@ -4,7 +4,7 @@ Installation
 
 [Getting Started](https://github.com/phanrahan/magma/wiki/Getting-Started/)
 
-[Circuits(https://github.com/phanrahan/magma/wiki/Circuits/)
+
 
 
 [Types](https://github.com/phanrahan/magma/wiki/Types/)
@@ -14,6 +14,8 @@ Installation
 - Bits(n) = Array(n, Bit)
 - SInt(n)
 - UInt(n)
+
+[Circuits](https://github.com/phanrahan/magma/wiki/Circuits/)
 
 [Circuit Metaprogramming](https://github.com/phanrahan/magma/wiki/Metaprogramming/)
 - Declarations: DeclareCircuit
