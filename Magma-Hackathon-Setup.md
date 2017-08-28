@@ -23,9 +23,9 @@ Install virtualenv. For Python 2, replace `pip3` with `pip`. `--user` installs t
 $ pip3 install --user virtualenv
 ```
 
-Create a virtual environment
+Create a virtual environment (replace `python3` with your desired Python)
 ```
-$ virtualenv magma_venv -p python3  # replace python3 with the version of Python you'd like to use
+$ virtualenv magma_venv -p python3
 ```
 
 # Setup
