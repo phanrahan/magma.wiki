@@ -16,6 +16,14 @@ Installation
 - UInt(n)
 
 [Circuits](https://github.com/phanrahan/magma/wiki/Circuits/)
+- Logic operators
+- Arithmetic operators
+- Comparison operators
+- Multiplexers
+- Decoders and Encoders
+- Flip flops
+- Registers
+- Memories
 
 [Circuit Metaprogramming](https://github.com/phanrahan/magma/wiki/Metaprogramming/)
 - Declarations: DeclareCircuit
