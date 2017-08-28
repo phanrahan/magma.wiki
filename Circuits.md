@@ -1,7 +1,8 @@
-
-
-Flip-Flops
-
-Registers
-
-Memories
+- Logic operators
+- Arithmetic operators
+- Comparison operators
+- Multiplexers
+- Decoders and Encoders
+- Flip flops
+- Registers
+- Memories
