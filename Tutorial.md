@@ -8,6 +8,7 @@ Installation
 
 
 [Types](https://github.com/phanrahan/magma/wiki/Types/)
+- Clock
 - Bit
 - Array(n,T)
 - Tuple(name0, T0, name1, T1, …, namen, Tn)
