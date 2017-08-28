@@ -34,3 +34,9 @@ Later, you can deactivate the virtual environment with the command `deactivate`
 * [magma setup instructions](https://github.com/phanrahan/magma#setup)
 * [mantle setup instructions](https://github.com/phanrahan/mantle#setup)
 * [loam setup instructions](https://github.com/phanrahan/loam#setup)
+
+To follow along with the notebook examples, install jupyter.  Read the [jupyter documentation](http://jupyter-notebook.readthedocs.io/en/latest/) for more information.
+```
+$ pip install jupyter
+$ cd magma/notebooks
+$ jupyter notebook  # 
