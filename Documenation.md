@@ -19,6 +19,8 @@ move to magmathon repo?
   - Tuple(name0, T0, name1, T1, …, namen, Tn)
 
 - Conversions
+  - bit
+  - clock
   - array
   - bits
   - uint
