@@ -28,7 +28,7 @@ Create a virtual environment
 $ virtualenv magma_venv -p python3  # replace python3 with the version of Python you'd like to use
 ```
 
-# magma, mantle, loam
-Follow the [magma setup instructions](https://github.com/phanrahan/magma#setup)
-Follow the [mantle setup instructions](https://github.com/phanrahan/mantle#setup)
-Follow the [loam setup instructions](https://github.com/phanrahan/loam#setup)
+# Setup
+* [magma setup instructions](https://github.com/phanrahan/magma#setup)
+* [mantle setup instructions](https://github.com/phanrahan/mantle#setup)
+* [loam setup instructions](https://github.com/phanrahan/loam#setup)
