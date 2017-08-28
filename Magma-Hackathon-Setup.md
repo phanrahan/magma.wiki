@@ -28,6 +28,7 @@ Create and activate a virtual environment (replace `python3` with your desired P
 $ virtualenv magma_venv -p python3
 $ source magma_venv/bin/activate
 ```
+Later, you can deactivate the virtual environment with the command `deactivate`
 
 # Setup
 * [magma setup instructions](https://github.com/phanrahan/magma#setup)
