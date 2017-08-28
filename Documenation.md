@@ -9,13 +9,38 @@ move to magmathon repo?
 - [Verilog](https://github.com/phanrahan/magma/blob/master/notebooks/tutorial/Verilog.ipynb)
 
 [Types and Operations](https://github.com/phanrahan/magma/wiki/Types-and-Operations/)
-- Clock
-- Bit
-- Array(n,T)
-- Tuple(name0, T0, name1, T1, …, namen, Tn)
-- Bits(n) = Array(n, Bit)
-- SInt(n)
-- UInt(n)
+- Type hierarchy
+  - Clock
+  - Bit
+  - Array(n,T)
+    - Bits(n) = Array(n, Bit)
+      - SInt(n)
+      - UInt(n)
+  - Tuple(name0, T0, name1, T1, …, namen, Tn)
+
+- Conversions
+  - array
+  - bits
+  - uint
+  - sint
+
+- Operators
+  - All
+     == !=
+  - Bit
+     & | ^ ~
+  - Bits
+     & | ^ ~ >> <<
+  - UInt, Sint
+     >>
+     +, -, *, /
+     < <= > >=
+
+- Functions
+  - concat
+  - repeat
+  - zext
+  - sext
 
 [Circuits](https://github.com/phanrahan/magma/wiki/Circuits/)
 - Combinational logic
