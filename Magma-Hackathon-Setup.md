@@ -39,5 +39,5 @@ To follow along with the notebook examples, install jupyter.  Read the [jupyter 
 ```
 $ pip install jupyter
 $ cd magma/notebooks
-$ jupyter notebook  # should open your browser
+$ jupyter notebook  # starts the notebook server, view it in your browser
 ```
