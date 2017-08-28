@@ -17,12 +17,12 @@ Types, Operators, and Functions
 
 - Operators
   - All
-     == !=
+     - == !=
   - Bit
-     & | ^ ~
+     - & | ^ ~
   - Bits
-     & | ^ ~ >> <<
+     - & | ^ ~ >> <<
   - UInt, Sint
-     >>
-     +, -, *, /
-     < <= > >=
+     - >>
+     - +, -, *, /
+     - < <= > >=
