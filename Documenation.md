@@ -37,18 +37,18 @@ move to magmathon repo?
   - sext
 
 [Circuits](https://github.com/phanrahan/magma/wiki/Circuits/)
+
 - Combinational logic
-  - Logic operators
-  - Arithmetic operators
-  - Comparison operators
+  - Logical Operators
+  - Arithmetic Operators
+  - Comparison Operators
   - Multiplexers
-  - Decoders, Encoders and Arbiters
+  - Decoders, Encoders, and Arbiters
 - Sequential logic
-  - Flip flops
-  - Registers
-  - Shift registers
+  - Flip-flops and Register
   - Counters
-- Memories
+  - Shift Registers
+- Memory
 
 [Circuit Metaprogramming](https://github.com/phanrahan/magma/wiki/Circuit-Metaprogramming/)
 - Declarations: DeclareCircuit
