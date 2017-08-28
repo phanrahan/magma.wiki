@@ -39,4 +39,4 @@ To follow along with the notebook examples, install jupyter.  Read the [jupyter 
 ```
 $ pip install jupyter
 $ cd magma/notebooks
-$ jupyter notebook  # 
+$ jupyter notebook
