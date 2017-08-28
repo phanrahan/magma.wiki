@@ -49,4 +49,26 @@ $ jupyter notebook  # starts the notebook server, view it in your browser
 
 To program the icestick, you will need to install the icestorm toolchain. Follow the instructions on the [icestorm website](http://www.clifford.at/icestorm/) under "Where are the Tools? How to install?". MacOS users be sure to read [these notes](http://www.clifford.at/icestorm/notes_osx.html)
 
+
+### ATTENTION MAC USERS
+Please read these [notes](http://www.clifford.at/icestorm/notes_osx.html)
+
+One annoying problem on the Mac is the FTDI drivers.
+
+There are three different FTDI drivers for OSX:
+1. Apple
+2. FTDI
+3. open-source
+
+In order to use the icestorm programmer (`iceprog`), you will need to unload the Apple and FTDI drivers.
+
+```
+$ sudo kextunload -b com.apple.driver.AppleUSBFTDI
+```
+
+To reload the driver later, substitute `kextunload` with `kextload` in the above command reload.
+
+**NB:** You will need to do this again after restarting.
+
+
 To use the coreir backend, follow the [coreir installation guide](https://github.com/rdaly525/coreir/blob/master/INSTALL.md)
