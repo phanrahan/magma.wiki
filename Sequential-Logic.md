@@ -1,5 +1,0 @@
-Flip-Flops
-
-Registers
-
-Memories
