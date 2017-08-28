@@ -12,7 +12,7 @@ Installation
 - Decoders and Encoders
 
 [Sequential Logic](https://github.com/phanrahan/magma/wiki/Sequential/)
-- Flip flops: DFF, ...
+- Flip flops
 - Registers
 
 [Types](https://github.com/phanrahan/magma/wiki/Types/)
@@ -30,7 +30,13 @@ Installation
 - DefineRegister(n)
 - class SubCircuit(Circuit)
 
-[Higher-Order circuit operators](https://github.com/phanrahan/magma/wiki/Higher/)
+[Higher-Order Circuit functions](https://github.com/phanrahan/magma/wiki/Higher/)
+- compose
+- curry, uncurry
+- fork, join, flat
+- fold, scan
+- braid
+- row, col, map_
 
 Appendix: Logisym
 - generating magma circuit from logisim
