@@ -20,9 +20,9 @@ $ sudo apt-get install python3 python3-pip verilator
 
 ## Virtual Environment
 
-Install virtualenv. For Python 2, replace `pip3` with `pip`. `--user` installs to a local directory (does not need sudo)
+Install virtualenv. For Python 2, replace `pip3` with `pip`.
 ```
-$ pip3 install --user virtualenv
+$ sudo pip3 install virtualenv
 ```
 
 Create and activate a virtual environment (replace `python3` with your desired Python). **NOTE:** You will will need to run the `source magma_venv/bin/activate` command every time you start a new shell.
