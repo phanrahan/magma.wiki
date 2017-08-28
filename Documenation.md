@@ -14,13 +14,17 @@ move to magmathon repo?
 - UInt(n)
 
 [Circuits](https://github.com/phanrahan/magma/wiki/Circuits/)
-- Logic operators
-- Arithmetic operators
-- Comparison operators
-- Multiplexers
-- Decoders and Encoders
-- Flip flops
-- Registers
+- Combinational logic
+  - Logic operators
+  - Arithmetic operators
+  - Comparison operators
+  - Multiplexers
+  - Decoders, Encoders and Arbiters
+- Sequential logic
+  - Flip flops
+  - Registers
+  - Shift registers
+  - Counters
 - Memories
 
 [Circuit Metaprogramming](https://github.com/phanrahan/magma/wiki/Circuit-Metaprogramming/)
@@ -36,11 +40,10 @@ move to magmathon repo?
 - braid
 - row, col, map_
 
-Appendix: Logisym
-- generating magma circuit from logisim
-
 Appendix: Python Simulator
 
 Appendix: Running on the icestick
+
+Appendix: Logisym
 
 [Appendix: Naming conventions](https://github.com/phanrahan/magma/wiki/Naming/)
