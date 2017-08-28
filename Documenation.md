@@ -18,14 +18,6 @@ move to magmathon repo?
       - UInt(n)
   - Tuple(name0, T0, name1, T1, …, namen, Tn)
 
-- Conversions
-  - bit
-  - clock
-  - array
-  - bits
-  - uint
-  - sint
-
 - Operators
    - All
      - \== \!=
