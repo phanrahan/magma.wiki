@@ -18,6 +18,8 @@ $ brew install python3 verilator
 $ sudo apt-get install python3 python3-pip verilator
 ```
 
+## Virtual Environment
+
 Install virtualenv. For Python 2, replace `pip3` with `pip`. `--user` installs to a local directory (does not need sudo)
 ```
 $ pip3 install --user virtualenv
