@@ -1,11 +1,8 @@
 move to magmathon repo?
 
-Installation
+[Installation[(https://github.com/phanrahan/magma/wiki)
 
 [Getting Started](https://github.com/phanrahan/magma/wiki/Getting-Started/)
-
-
-
 
 [Types](https://github.com/phanrahan/magma/wiki/Types/)
 - Clock
