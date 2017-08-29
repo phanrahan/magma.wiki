@@ -89,7 +89,7 @@ Note that this is a class method.
 Note also that the circuit being defined is passed as an argument to `definition`,
 and the body of that function is identical to the code inside `DefineCircuit` and `EndCircuit`.
 
-This magic is all down with python metaclasses.
+This magic is all done with python metaclasses.
 
 ## Verilog
 
@@ -140,5 +140,5 @@ endmodule'''
 CSA4 = DefineFromTemplatedVerilog(source, **dict(N=4))[0]
 ```
 
-Examples using these two functions are in a juputer
+Examples using these two functions are in a jupyter
 [notebook](https://github.com/phanrahan/magma/blob/master/notebooks/tutorial/Verilog.ipynb)
