@@ -118,12 +118,12 @@ an arithmetic shift right operator (which replicates the sign bit as it shifts r
 
 Magma has many other utility functions.
 
-```
+```python
 # concatenate Arrays, Bits, UInt, SInt.
 concat(a0, a1, ...,an)
 
 # form an array by repeat a complex value n times
-# form an Bits by repeating a bit n times.
+# form a Bits by repeating a bit n times.
 repeat(value, n)
 
 # zero extend a Bits, UInt, SInt by n bits
@@ -143,7 +143,7 @@ Finally, registers and memories are defined as primitive circuits.
 Additional circuits are provided in the
 [Mantle](https://github.com/phanrahan/mantle) library.
 These circuits include counters, shift register, and other useful functions.
-Finally, the mantle library include low-level device primitives for different FPGAs,
+Finally, the mantle library includes low-level device primitives for different FPGAs,
 and efficient vendor-specific implementations of the standard Magma primitives.
 
 - Combinational logic
