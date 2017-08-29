@@ -18,7 +18,7 @@ With this function it is possible to create systolic circuits.
 
 Create a new circuit by composing `g` with `h`.
 This has the effect of wiring `h`'s outputs to `g`'s inputs.
-```
+```python
 f = compose(g, h)
 ```
 
@@ -27,16 +27,16 @@ f = compose(g, h)
 The curry function takes a circuit `g` 
 and breaks apart an input argument array into separate input arguments for each element of the array.
 The argument chosen to be split apart is given by `prefix`.
-```
+```python
 f = curry(g, prefix='I')
 ```
 
 Suppose we have a circuit like a `ROM`
-```
+```python
 # ROM2 :: I:In(Bits(2)), O:Out(Bit)
 ```
 then
-```
+```python
 # LUT2 :: I0:In(Bit), I1:In(Bit), Out(Bit)
 LUT2 = curry(ROM2) 
 ```
@@ -46,11 +46,11 @@ The `uncurry` function takes a circuit `g`
 and combines all the input arguments beginning with `prefix`
 into a single input argument named `prefix`.
 All these arguments must have the same type.
-```
+```python
 f = curry(g, prefix='I')
 ```
 Applying `uncurry` to `LUT2` returns `ROM2`.
-```
+```python
 ROM2 = curry(LUT2) 
 ```
 
@@ -61,7 +61,7 @@ with the same interface.
 A new circuit is returned with inputs and outputs
 which are combined into array of length equal to the number of circuits.
 
-```
+```python
 f = join([fs])
 ```
 
@@ -69,11 +69,11 @@ f = join([fs])
 
 The classic example of join is to form a register.
 First, we start with a `DFF`
-```
+```python
 # DFF :: I:In(Bit), O(Bit)
 dff = DFF()
 ```
-```
+```python
 # reg :: I:In(Bits(8)), O(Bits(n))
 reg = join(FFs(8))
 ```
@@ -102,7 +102,7 @@ the output from circuit i-1 is wired to the input of circuit i.
 ![fold](https://github.com/phanrahan/magma/blob/master/doc/images/fold.jpg)
 
 The classic example of a fold is a serial-in, serial-out (SISO) shift register.
-```
+```python
 # SISO :: I:In(Bit), O:Out(Bit))
 SISO = fold(FFs(8), foldargs={'I':'O'})
 ```
@@ -118,7 +118,7 @@ The difference is that all the intermediate outputs are preserved.
 ![scan](https://github.com/phanrahan/magma/blob/master/doc/images/scan.jpg)
 
 The classic example of a scan is a serial-in parallel-out (SIPO) shift register.
-```
+```python
 # SIPO :: I:In(Bit), O:Out(Bits(8)))
 SISO = fold(FFs(8), foldargs={'I':'O'})
 ```
@@ -134,7 +134,7 @@ multiple patterns can be combined.
 The names of the arguments are passed into braid,
 and a wiring function is applied to those operators.
 The general form is
-```
+```python
 #
 #  forkargs : list of argument names to fork
 #  joinargs : list of argument names to join
@@ -158,7 +158,7 @@ braid( [fs],forkargs=[],
 ```
 
 A good example of `braid` is the above register example,
-```
+```python
 reg = braid(FFs(8), forkargs='CLK', joinargs=['I', 'O'])
 ```
 The input `I` and output `O` are joined,
@@ -167,7 +167,7 @@ and the clock `CLK` is forked.
 ### Utilities
 
 These utilities call the function f n times to create a list of circuits.
-```
+```python
 row(f, n)
 col(f, n)
 map_(f, n)
