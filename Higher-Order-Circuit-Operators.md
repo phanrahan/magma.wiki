@@ -77,7 +77,7 @@ dff = DFF()
 # reg :: I:In(Bits(8)), O(Bits(n))
 reg = join(FFs(8))
 ```
-`FFs` returns n `DFF`s in a list.
+`FFs(n)` returns n `DFF`s in a list.
 
 The `flat` function is similar to `join`.
 The difference is in `flat` each argument is interpreted to be an array,
