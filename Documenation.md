@@ -1,5 +1,3 @@
-move to magmathon repo?
-
 [Installation](https://github.com/phanrahan/magma/wiki)
 
 [Getting Started](https://github.com/phanrahan/magma/wiki/Getting-Started/)
