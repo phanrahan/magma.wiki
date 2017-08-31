@@ -39,7 +39,6 @@ move to magmathon repo?
 - [Mantle](https://github.com/phanrahan/mantle)
 
 [Circuits](https://github.com/phanrahan/magma/wiki/Circuits/)
-
 - Circuits
 - Circuit instances
 - Wiring
@@ -58,10 +57,9 @@ move to magmathon repo?
 - braid
 - row, col, map_
 
-Appendix: Python Simulator
+Appendix: Running the Python Simulator
 
 Appendix: Running on the icestick
 
 Appendix: Logisym
 
-[Appendix: Naming conventions](https://github.com/phanrahan/magma/wiki/Naming/)
