@@ -1,6 +1,6 @@
 move to magmathon repo?
 
-[Installation[(https://github.com/phanrahan/magma/wiki)
+[Installation](https://github.com/phanrahan/magma/wiki)
 
 [Getting Started](https://github.com/phanrahan/magma/wiki/Getting-Started/)
 - [Full Adder](https://github.com/phanrahan/magma/blob/master/notebooks/tutorial/FullAdder.ipynb)
