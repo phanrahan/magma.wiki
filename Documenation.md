@@ -46,6 +46,8 @@
 - Declarations: DeclareCircuit
 - Definitions: DefineCircuit, EndCircuit
 - class SubCircuit(Circuit)
+- Verilog declatations: DeclareFromVerilog, DeclareFromVerilogFile, 
+- Verilog definitions: DefineFromVerilog, DefineFromVerilogFile, DefineFromTemplatedVerilog, DefineFromTemplatedVerilogFile
 
 [Higher-Order Circuit functions](https://github.com/phanrahan/magma/wiki/Higher-Order-Circuit-Operators/)
 - compose
