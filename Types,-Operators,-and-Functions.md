@@ -1,1 +1,6 @@
-Moved to https://github.com/phanrahan/magma/blob/master/doc/types.md
+Moved to
+* [Types and Values](types_and_values.md)
+* [Conversions](conversions.md)
+* [Operators](operators.md)
+* [Utility Functions](utility_functions.md)
+* [Mantle Primitives](mantle_primitives.md)
