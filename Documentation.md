@@ -1,3 +1,7 @@
+Documentation has moved to https://github.com/phanrahan/magma/tree/master/doc
+
+# THE REST OF THIS PAGE IS OUT OF DATE
+
 [Installation](https://github.com/phanrahan/magma/wiki)
 
 [Getting Started](https://github.com/phanrahan/magma/wiki/Getting-Started/)
